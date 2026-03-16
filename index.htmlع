@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Smart Receiver Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-content">
+            <div class="boot-logo">SMART<span>PRO</span></div>
+            <div class="loader"></div>
+            <p>جاري تحميل النظام...</p>
+        </div>
+    </div>
+
+    <div class="main-container" id="main-ui">
+        <div class="video-bg">
+            <video id="main-video" autoplay muted loop playsinline>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div id="infobar" class="infobar hidden">
+            <div class="info-top">
+                <div class="ch-main">
+                    <span class="ch-id" id="info-num">001</span>
+                    <span class="ch-name" id="info-name">قناة التجربة</span>
+                    <span class="res-tag">HD</span>
+                </div>
+                <div id="clock" class="clock">00:00:00</div>
+            </div>
+            
+            <div class="epg-info">
+                <div class="now-next">
+                    <p><strong>الآن:</strong> <span id="program-now">بث مباشر للقناة</span></p>
+                    <p class="next-p"><strong>التالي:</strong> <span id="program-next">نشرة الأخبار الرئيسية</span></p>
+                </div>
+            </div>
+
+            <div class="info-bottom">
+                <div class="technical">
+                    <span id="info-freq">11747 V 27500</span>
+                    <span class="provider">SMART-SAT</span>
+                </div>
+                <div class="signal-group">
+                    <div class="sig-label">الجودة: <span id="sig-perc">85%</span></div>
+                    <div class="sig-bar"><div id="sig-fill" class="fill"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="side-menu" class="side-menu hidden">
+            <div class="menu-header">قائمة القنوات</div>
+            <ul id="channel-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
