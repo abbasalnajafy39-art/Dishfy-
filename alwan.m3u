@@ -1,1 +1,12 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="" group-title="Alwan Sports",Alwan Sport 1 HD
+https://vavoo.to/vavoo-iptv/play/alwan-sport-1
+#EXTINF:-1 tvg-logo="" group-title="Alwan Sports",Alwan Sport 2 HD
+https://vavoo.to/vavoo-iptv/play/alwan-sport-2
+#EXTINF:-1 tvg-logo="" group-title="Alwan Movies",Alwan Movies HD
+https://vavoo.to/vavoo-iptv/play/alwan-movies
+#EXTINF:-1 tvg-logo="" group-title="Alwan Series",Alwan Series HD
+https://vavoo.to/vavoo-iptv/play/alwan-series
+#EXTINF:-1 tvg-logo="" group-title="Alwan 4K",Alwan Sport 4K UHD
+https://vavoo.to/vavoo-iptv/play/alwan-sport-4k
 
