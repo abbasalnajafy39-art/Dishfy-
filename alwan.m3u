@@ -3,9 +3,21 @@
 https://live-hls-web-aje.getaj.net/AJE/03.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Alwan Sports",Alwan Sport 2 HD
 https://live.alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Alwan Movies",Alwan Movies HD
-https://live-hls-web-aje.getaj.net/AJE/03.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Alwan Series",Alwan Series HD
+#EXTINF:-1 tvg-logo="" group-title="Alwan Sports",Alwan Sport 3 HD
 https://live.alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Alwan 4K",Alwan Sport 4K UHD
+https://live-hls-web-aje.getaj.net/AJob/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan Movies",Alwan Movies 1 HD
 https://live-hls-web-aje.getaj.net/AJE/03.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan Movies",Alwan Movies 2 HD
+https://live.alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan 4K",Alwan Movies 4K UHD
+https://live-alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan Series",Alwan Series HD
+https://live-hls-web-aje.getaj.net/AJE/03.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan 4K",Alwan Series 4K UHD
+https://live-alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan Kids",Alwan Kids HD
+https://live-hls-web-aje.getaj.net/AJE/03.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Alwan News",Alwan News HD
+https://live.alarabiya.net/alarabiya/smil:alarabiya.smil/playlist.m3u8
